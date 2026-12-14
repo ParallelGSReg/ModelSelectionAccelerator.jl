@@ -1,3 +1,5 @@
+> 🚧 **Archived — unfinished.** This experiment was never released and depends on [ModelSelection.jl](https://github.com/ParallelGSReg/ModelSelection.jl), which is discontinued. For all-subset regression, use [GlobalSearchRegression.jl](https://github.com/ParallelGSReg/GlobalSearchRegression.jl).
+
 # ModelSelectionAccelerator.jl
 
 [![][documentation-main-img]][documentation-main-url] [![][build-main-img]][build-main-url]
